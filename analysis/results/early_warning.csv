@@ -1,0 +1,84 @@
+﻿alert_month,district_name,alert_type,subject,observed_value,reference_value,z_score,severity
+2026-11-01,Ajapnyak,Budget overrun,Shelter,152100.00,100700,NULL,Critical
+2026-11-01,Ajapnyak,Budget overrun,Salary,1724700.00,1355800,NULL,Critical
+2026-11-01,Arabkir,Budget overrun,Transport,239000.00,135700,NULL,Critical
+2026-11-01,Avan,Budget overrun,Shelter,87200.00,64900,NULL,Critical
+2026-11-01,Davtashen,Budget overrun,Feeding Station,26800.00,16700,NULL,Critical
+2026-11-01,Davtashen,Budget overrun,Transport,74500.00,59400,NULL,Critical
+2026-11-01,Kanaker-Zeytun,Budget overrun,Transport,121000.00,95900,NULL,Critical
+2026-11-01,Kanaker-Zeytun,Budget overrun,Food,140900.00,107100,NULL,Critical
+2026-11-01,Kentron,Budget overrun,Transport,111500.00,81000,NULL,Critical
+2026-11-01,Malatia-Sebastia,Budget overrun,Food,531000.00,420700,NULL,Critical
+2026-11-01,Nor Nork,Budget overrun,Food,318500.00,247100,NULL,Critical
+2026-11-01,Shengavit,Budget overrun,Transport,178900.00,131700,NULL,Critical
+2026-11-01,Arabkir,Low feeding regularity,Station 27,46.67,70,NULL,Critical
+2026-11-01,Davtashen,Low feeding regularity,Station 45,33.33,70,NULL,Critical
+2026-11-01,Erebuni,Low feeding regularity,Station 81,30.00,70,NULL,Critical
+2026-11-01,Kanaker-Zeytun,Low feeding regularity,Station 54,43.33,70,NULL,Critical
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 99,46.67,70,NULL,Critical
+2026-11-01,Nork-Marash,Low feeding regularity,Station 90,33.33,70,NULL,Critical
+2026-11-01,Nork-Marash,Low feeding regularity,Station 9,43.33,70,NULL,Critical
+2026-11-01,Nubarashen,Low feeding regularity,Station 36,40.00,70,NULL,Critical
+2026-11-01,Shengavit,Low feeding regularity,Station 63,16.67,70,NULL,Critical
+2026-11-01,Ajapnyak,Budget overrun,Transport,153900.00,140500,NULL,Warning
+2026-11-01,Ajapnyak,Budget overrun,Administration,38800.00,37100,NULL,Warning
+2026-11-01,Arabkir,Budget overrun,Food,342800.00,283800,NULL,Warning
+2026-11-01,Arabkir,Budget overrun,Medical,179500.00,147800,NULL,Warning
+2026-11-01,Arabkir,Budget overrun,Feeding Station,132100.00,125400,NULL,Warning
+2026-11-01,Arabkir,Budget overrun,Salary,1298100.00,1144800,NULL,Warning
+2026-11-01,Arabkir,Budget overrun,Administration,57400.00,54400,NULL,Warning
+2026-11-01,Avan,Budget overrun,Food,132600.00,115800,NULL,Warning
+2026-11-01,Avan,Budget overrun,Feeding Station,56800.00,49400,NULL,Warning
+2026-11-01,Avan,Budget overrun,Salary,646200.00,562700,NULL,Warning
+2026-11-01,Avan,Budget overrun,Transport,85700.00,74100,NULL,Warning
+2026-11-01,Davtashen,Budget overrun,Food,220400.00,199200,NULL,Warning
+2026-11-01,Erebuni,Budget overrun,Food,231000.00,207300,NULL,Warning
+2026-11-01,Erebuni,Budget overrun,Salary,1474300.00,1456900,NULL,Warning
+2026-11-01,Kanaker-Zeytun,Budget overrun,Medical,93800.00,88100,NULL,Warning
+2026-11-01,Kentron,Budget overrun,Food,243800.00,226700,NULL,Warning
+2026-11-01,Malatia-Sebastia,Budget overrun,Shelter,197200.00,180800,NULL,Warning
+2026-11-01,Nor Nork,Budget overrun,Salary,1249900.00,1172500,NULL,Warning
+2026-11-01,Nor Nork,Budget overrun,Transport,125500.00,114200,NULL,Warning
+2026-11-01,Nork-Marash,Budget overrun,Salary,733900.00,680400,NULL,Warning
+2026-11-01,Nork-Marash,Budget overrun,Transport,108900.00,95100,NULL,Warning
+2026-11-01,Nubarashen,Budget overrun,Food,128100.00,104800,NULL,Warning
+2026-11-01,Nubarashen,Budget overrun,Transport,74600.00,62000,NULL,Warning
+2026-11-01,Organization-wide,Budget overrun,Administration,270700.00,268500,NULL,Warning
+2026-11-01,Shengavit,Budget overrun,Food,195000.00,163600,NULL,Warning
+2026-11-01,Shengavit,Budget overrun,Medical,409900.00,374500,NULL,Warning
+2026-11-01,Shengavit,Budget overrun,Shelter,96700.00,90200,NULL,Warning
+2026-11-01,Shengavit,Budget overrun,Salary,2254400.00,2240300,NULL,Warning
+2026-11-01,Ajapnyak,Low feeding regularity,Station 1,63.33,70,NULL,Warning
+2026-11-01,Ajapnyak,Low feeding regularity,Station 13,66.67,70,NULL,Warning
+2026-11-01,Ajapnyak,Low feeding regularity,Station 72,50.00,70,NULL,Warning
+2026-11-01,Arabkir,Low feeding regularity,Station 2,63.33,70,NULL,Warning
+2026-11-01,Avan,Low feeding regularity,Station 31,60.00,70,NULL,Warning
+2026-11-01,Davtashen,Low feeding regularity,Station 43,66.67,70,NULL,Warning
+2026-11-01,Davtashen,Low feeding regularity,Station 16,63.33,70,NULL,Warning
+2026-11-01,Davtashen,Low feeding regularity,Station 47,60.00,70,NULL,Warning
+2026-11-01,Davtashen,Low feeding regularity,Station 4,60.00,70,NULL,Warning
+2026-11-01,Erebuni,Low feeding regularity,Station 48,66.67,70,NULL,Warning
+2026-11-01,Erebuni,Low feeding regularity,Station 50,56.67,70,NULL,Warning
+2026-11-01,Erebuni,Low feeding regularity,Station 69,66.67,70,NULL,Warning
+2026-11-01,Kanaker-Zeytun,Low feeding regularity,Station 12,56.67,70,NULL,Warning
+2026-11-01,Kanaker-Zeytun,Low feeding regularity,Station 77,63.33,70,NULL,Warning
+2026-11-01,Kentron,Low feeding regularity,Station 18,50.00,70,NULL,Warning
+2026-11-01,Kentron,Low feeding regularity,Station 83,63.33,70,NULL,Warning
+2026-11-01,Kentron,Low feeding regularity,Station 6,60.00,70,NULL,Warning
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 7,66.67,70,NULL,Warning
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 82,66.67,70,NULL,Warning
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 67,63.33,70,NULL,Warning
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 73,66.67,70,NULL,Warning
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 37,66.67,70,NULL,Warning
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 26,63.33,70,NULL,Warning
+2026-11-01,Malatia-Sebastia,Low feeding regularity,Station 87,66.67,70,NULL,Warning
+2026-11-01,Nor Nork,Low feeding regularity,Station 97,56.67,70,NULL,Warning
+2026-11-01,Nor Nork,Low feeding regularity,Station 29,63.33,70,NULL,Warning
+2026-11-01,Nor Nork,Low feeding regularity,Station 41,66.67,70,NULL,Warning
+2026-11-01,Nor Nork,Low feeding regularity,Station 59,63.33,70,NULL,Warning
+2026-11-01,Nork-Marash,Low feeding regularity,Station 86,60.00,70,NULL,Warning
+2026-11-01,Nubarashen,Low feeding regularity,Station 66,63.33,70,NULL,Warning
+2026-11-01,Shengavit,Low feeding regularity,Station 60,63.33,70,NULL,Warning
+2026-11-01,Shengavit,Low feeding regularity,Station 85,60.00,70,NULL,Warning
+2026-11-01,Shengavit,Low feeding regularity,Station 23,60.00,70,NULL,Warning
+2026-11-01,Shengavit,Low feeding regularity,Station 91,66.67,70,NULL,Warning

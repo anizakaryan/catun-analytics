@@ -1,0 +1,68 @@
+﻿table_name,column_name,data_type,is_nullable,key_type
+Adoptions,adoption_id,int,NO,PRIMARY KEY
+Adoptions,cat_id,int,NO,"FOREIGN KEY, UNIQUE"
+Adoptions,staff_id,int,NO,FOREIGN KEY
+Adoptions,adopter_id,int,NO,NULL
+Adoptions,adoption_date,date,NO,NULL
+Budgets,budget_id,int,NO,PRIMARY KEY
+Budgets,district_id,int,YES,"FOREIGN KEY, UNIQUE"
+Budgets,budget_month,date,NO,UNIQUE
+Budgets,expense_category,varchar(30),NO,UNIQUE
+Budgets,allocated_amount,"decimal(12,2)",NO,NULL
+Cats,cat_id,int,NO,PRIMARY KEY
+Cats,cat_name,nvarchar(50),YES,NULL
+Cats,district_id,int,NO,FOREIGN KEY
+Cats,gender,varchar(10),NO,NULL
+Cats,estimated_birth_date,date,YES,NULL
+Cats,registration_date,date,NO,NULL
+Cats,sterilization_date,date,YES,NULL
+Cats,status,varchar(20),NO,NULL
+Cats,sterilization_status,varchar(20),NO,NULL
+Districts,district_id,int,NO,PRIMARY KEY
+Districts,district_name,nvarchar(50),NO,UNIQUE
+Districts,area_km2,"decimal(6,2)",NO,NULL
+DistrictSurveys,survey_id,int,NO,PRIMARY KEY
+DistrictSurveys,district_id,int,NO,"FOREIGN KEY, UNIQUE"
+DistrictSurveys,survey_date,date,NO,UNIQUE
+DistrictSurveys,estimated_cat_count,int,NO,NULL
+Donations,donation_id,int,NO,PRIMARY KEY
+Donations,donor_id,int,NO,NULL
+Donations,donor_type,varchar(20),NO,NULL
+Donations,district_id,int,YES,FOREIGN KEY
+Donations,donation_date,date,NO,NULL
+Donations,amount,"decimal(12,2)",NO,NULL
+Donations,purpose,varchar(30),NO,NULL
+Expenses,expense_id,int,NO,PRIMARY KEY
+Expenses,district_id,int,YES,FOREIGN KEY
+Expenses,expense_date,date,NO,NULL
+Expenses,expense_category,varchar(30),NO,NULL
+Expenses,amount,"decimal(12,2)",NO,NULL
+Facilities,facility_id,int,NO,PRIMARY KEY
+Facilities,district_id,int,NO,FOREIGN KEY
+Facilities,facility_type,varchar(20),NO,NULL
+Facilities,address,nvarchar(150),NO,NULL
+Facilities,installation_date,date,NO,NULL
+Facilities,capacity,int,NO,NULL
+Facilities,status,varchar(20),NO,NULL
+Facilities,deactivation_date,date,YES,NULL
+FeedingLogs,feeding_id,int,NO,PRIMARY KEY
+FeedingLogs,facility_id,int,NO,"FOREIGN KEY, UNIQUE"
+FeedingLogs,staff_id,int,NO,FOREIGN KEY
+FeedingLogs,feeding_datetime,datetime2(0),NO,UNIQUE
+FeedingLogs,food_kg,"decimal(6,2)",NO,NULL
+FeedingLogs,food_type,varchar(20),NO,NULL
+MedicalRecords,medical_id,int,NO,PRIMARY KEY
+MedicalRecords,cat_id,int,NO,FOREIGN KEY
+MedicalRecords,procedure_type,varchar(30),NO,NULL
+MedicalRecords,procedure_date,date,NO,NULL
+MedicalRecords,clinic_name,nvarchar(100),NO,NULL
+MedicalRecords,outcome,varchar(20),NO,NULL
+Staff,staff_id,int,NO,PRIMARY KEY
+Staff,district_id,int,NO,FOREIGN KEY
+Staff,first_name,nvarchar(50),NO,NULL
+Staff,last_name,nvarchar(50),NO,NULL
+Staff,staff_type,varchar(15),NO,NULL
+Staff,role,varchar(50),NO,NULL
+Staff,start_date,date,NO,NULL
+Staff,end_date,date,YES,NULL
+Staff,monthly_salary,"decimal(12,2)",YES,NULL

@@ -1,0 +1,11 @@
+﻿rule_id,rule_name,violations
+DQ01,Birth date after registration,0
+DQ02,Adoption before registration,0
+DQ03,Inconsistent adoption status,0
+DQ04,Medical procedure before registration,0
+DQ05,Feeding outside facility operating dates,0
+DQ06,Feeding outside staff working period,0
+DQ07,Inconsistent salary records,0
+DQ08,Expense without corresponding budget,0
+DQ09,Inconsistent donor classification,0
+DQ10,Sterilization date without matching medical record,0

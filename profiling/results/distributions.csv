@@ -1,0 +1,26 @@
+﻿metric,category,frequency,percentage
+Cat gender,Male,1470,49.000000000000
+Cat gender,Female,1402,46.730000000000
+Cat gender,Unknown,128,4.270000000000
+Cat status,Stray,2174,72.470000000000
+Cat status,Adopted,600,20.000000000000
+Cat status,Fostered,113,3.770000000000
+Cat status,Missing,66,2.200000000000
+Cat status,Deceased,47,1.570000000000
+Donor type,Individual,6652,95.030000000000
+Donor type,Business,291,4.160000000000
+Donor type,Grant,57,0.810000000000
+Expense category,Transport,2057,25.710000000000
+Expense category,Salary,1867,23.340000000000
+Expense category,Feeding Station,1369,17.110000000000
+Expense category,Shelter,1365,17.060000000000
+Expense category,Administration,512,6.400000000000
+Expense category,Food,420,5.250000000000
+Expense category,Medical,410,5.130000000000
+Facility type,Feeding station,100,55.560000000000
+Facility type,Shelter,80,44.440000000000
+Staff type,Employee,76,50.670000000000
+Staff type,Volunteer,74,49.330000000000
+Sterilization status,Sterilized,1674,55.800000000000
+Sterilization status,Not sterilized,1116,37.200000000000
+Sterilization status,Unknown,210,7.000000000000
