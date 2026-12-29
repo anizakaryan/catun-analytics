@@ -98,6 +98,3 @@ using the Largest Remainder Method.
 dotnet build src/database/Catun.sqlproj
 ```
 
-The repository includes a GitHub Actions workflow
-for automated SQL project builds.
-
